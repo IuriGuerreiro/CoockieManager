@@ -1,0 +1,46 @@
+================================================================================
+          COOKIE MANAGER - QUICK INSTALLATION GUIDE
+================================================================================
+
+STEP 1: Open Chrome Extensions Page
+------------------------------------
+- Open your Chrome browser (or any Chromium-based browser: Edge, Brave, Opera)
+- Type in the address bar: chrome://extensions/
+- Press Enter
+
+STEP 2: Enable Developer Mode
+------------------------------
+- Look for the "Developer mode" toggle in the TOP RIGHT corner
+- Click it to turn it ON (it should turn blue/highlighted)
+
+STEP 3: Load the Extension
+---------------------------
+- Click the "Load unpacked" button (appears after enabling Developer mode)
+- Navigate to this folder: F:\Projects\Programmes\CookieManager
+- Click "Select Folder"
+
+STEP 4: Verify Installation
+----------------------------
+- You should see "Cookie Manager" in your extensions list
+- Look for the cookie icon (🍪) in your browser toolbar
+- If you don't see it, click the puzzle piece icon and pin "Cookie Manager"
+
+STEP 5: Test It Out
+--------------------
+- Click the Cookie Manager icon
+- You should see your total cookie count
+- Try exporting cookies by clicking "Export All Cookies"
+- A JSON file will download
+
+================================================================================
+                        YOU'RE ALL SET!
+================================================================================
+
+QUICK USAGE:
+- Export All: Backs up all your cookies
+- Import: Restores cookies from a backup file
+- Filters: Export only specific domains
+
+See README.md for detailed documentation.
+
+================================================================================

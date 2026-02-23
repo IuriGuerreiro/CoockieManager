@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🍪 Cookie Manager</h2>
+
+    <!-- Cookie count display -->
+    <div id="cookieCount" class="count">Loading...</div>
+
+    <!-- Main actions -->
+    <button id="exportAllBtn" class="btn-primary">Export All Cookies</button>
+    <button id="importBtn" class="btn-secondary">Import Cookies</button>
+
+    <!-- Filters section -->
+    <div class="filters">
+      <h3>Filters</h3>
+      <label>Include domains (comma-separated):</label>
+      <input type="text" id="includeDomains" placeholder="example.com, google.com">
+
+      <label>Exclude domains (comma-separated):</label>
+      <input type="text" id="excludeDomains" placeholder="ads.com, tracker.com">
+
+      <button id="exportFilteredBtn" class="btn-secondary">Export Filtered</button>
+    </div>
+
+    <!-- Hidden file input -->
+    <input type="file" id="fileInput" accept=".json" style="display: none;">
+
+    <!-- Status message -->
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
